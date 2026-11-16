@@ -12,6 +12,11 @@ I build high-assurance security tools and design symmetric primitives.
 
 ---
 
+Try to break Krakken-2048! The author is asking the world to try and break Krakken-2048. See this repository:
+<a href="https://github.com/effjy/krakken-cryptanalysis-challenge">Krakken - Cryptanalysis Challenge</a>
+
+---
+
 <a href="https://github.com/effjy/effjy/"><img src="titles/recent-additions-title.svg" height="52" alt="Recent Additions"></a>
 
 <a href="https://github.com/effjy/heat/"><b>Heat v1.0.1</b></a>
