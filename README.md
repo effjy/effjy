@@ -12,7 +12,7 @@ I build high-assurance security tools and design symmetric primitives.
 
 ---
 
-Try to break Krakken-2048! The author is asking the world to try and break Krakken-2048. See this repository:<br><br>
+Try breaking Krakken-2048! The author is asking the world to try and break Krakken-2048. See this repository:<br><br>
 <a href="https://github.com/effjy/krakken-cryptanalysis-challenge">Krakken - Cryptanalysis Challenge</a>
 
 ---
