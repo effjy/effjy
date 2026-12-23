@@ -16,7 +16,19 @@ independent adversarial scrutiny.
 
 <br>
 
-**Independent scrutiny is welcome.**
+**Independent scrutiny is welcome.**<br>
+
+### Research Publication
+
+**Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Second Revised Edition)**
+
+Jean-François Lachance-Caumartin · December 16, 2026 · Figshare
+
+[**READ THE SCIENTIFIC PAPER →**](https://doi.org/10.6084/m9.figshare.35349820)
+
+DOI: [10.6084/m9.figshare.35349820](https://doi.org/10.6084/m9.figshare.35349820)
+
+<br>
 
 ---
 
