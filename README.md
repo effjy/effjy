@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/effjy/krakken-cryptanalysis-challenge">
-  <img src="krakken-banner3.png" width="100%" alt="Krakken-2048 — Enter the Open Cryptanalysis Challenge">
+  <img src="krakken-new-banner.png" width="100%" alt="Krakken-2048 — Enter the Open Cryptanalysis Challenge">
 </a>
 
 <br><br>
