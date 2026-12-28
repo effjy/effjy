@@ -24,9 +24,9 @@ independent adversarial scrutiny.
 
 Jean-François Lachance-Caumartin · December 16, 2026 · Figshare
 
-[**READ THE SCIENTIFIC PAPER →**](https://doi.org/10.6084/m9.figshare.35349820)
+[**READ THE SCIENTIFIC PAPER →**](https://doi.org/10.6084/m9.figshare.35499127)
 
-DOI: [10.6084/m9.figshare.35349820](https://doi.org/10.6084/m9.figshare.35349820)
+DOI: [10.6084/m9.figshare.353499127](https://doi.org/10.6084/m9.figshare.35499127)
 
 <br>
 
