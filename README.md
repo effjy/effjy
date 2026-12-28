@@ -20,13 +20,25 @@ independent adversarial scrutiny.
 
 ### Research Publication
 
-**Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Second Revised Edition)**
+**Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
 
-Jean-François Lachance-Caumartin · December 16, 2026 · Figshare
+Jean-François Lachance-Caumartin · December 27, 2026 · Figshare
 
 [**READ THE SCIENTIFIC PAPER →**](https://doi.org/10.6084/m9.figshare.35499127)
 
-DOI: [10.6084/m9.figshare.353499127](https://doi.org/10.6084/m9.figshare.35499127)
+DOI: [10.6084/m9.figshare.35499127](https://doi.org/10.6084/m9.figshare.35499127)
+
+<br>
+
+### Permanent Research Archive
+
+**Krakken-2048: Complete Cryptanalytic Research and Reproduction Archive (Research 01–30)**
+
+Version 2.0 · 30 research ledgers · 244 indexed mathematical results · 15 reproducibility packages
+
+[**ACCESS THE COMPLETE RESEARCH ARCHIVE →**](https://doi.org/10.5281/zenodo.25696620)
+
+DOI: [10.5281/zenodo.25696620](https://doi.org/10.5281/zenodo.25696620)
 
 <br>
 
