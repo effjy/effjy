@@ -18,6 +18,18 @@ independent adversarial scrutiny.
 
 **Independent scrutiny is welcome.**<br>
 
+---
+
+<a href="https://github.com/effjy/sentinel">
+  <img src="https://raw.githubusercontent.com/effjy/sentinel/main/icons/sentinel.svg" width="44" alt="Sentinel">
+</a>
+
+[**SENTINEL · LINUX FIREWALL →**](https://github.com/effjy/sentinel)
+
+Decide which apps can connect, save rules by destination, and see why a connection was allowed or blocked.
+
+---
+
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
