@@ -30,6 +30,16 @@ Decide which apps can connect, save rules by destination, and see why a connecti
 
 ---
 
+<a href="https://github.com/effjy/rescue">
+  <img src="https://raw.githubusercontent.com/effjy/rescue/main/.github/rescue.svg" width="44" alt="RESCUE">
+</a>
+
+[**RESCUE · LINUX INTEGRITY MONITOR →**](https://github.com/effjy/rescue)
+
+Watch for changes to processes, sockets and critical files, compare them with a signed baseline, and save a report from the terminal.
+
+---
+
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
