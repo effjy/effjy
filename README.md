@@ -208,4 +208,8 @@ Security Analyst · Cryptographic Researcher
 
 <sub>Experimental research · Not standardized · Not for production use</sub>
 
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=effjy&amp;label=Profile%20views&amp;color=0e7490&amp;style=flat" alt="Profile views">
+
 </div>
