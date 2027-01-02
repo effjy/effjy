@@ -150,6 +150,16 @@ Generate time-based one-time passwords on Linux and keep your account secrets in
 
 ---
 
+<a href="https://github.com/effjy/pq-zip">
+  <img src="https://raw.githubusercontent.com/effjy/pq-zip/main/data/pqzip-128.png" width="44" height="44" alt="PQ-Zip">
+</a>
+
+[**PQ-Zip · POST-QUANTUM ENCRYPTED ARCHIVES →**](https://github.com/effjy/pq-zip)
+
+Compress and encrypt files, folder names and directory structure in one password-protected .pqz archive.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
@@ -162,6 +172,7 @@ Generate time-based one-time passwords on Linux and keep your account secrets in
 | [**PQ-Scan**](https://github.com/effjy/pq-scan) | TLS readiness checks | Reports hybrid ML-KEM support | [Released · v1.1.1](https://github.com/effjy/pq-scan/releases/tag/v1.1.1) |
 | [**PQ-Note**](https://github.com/effjy/pq-note) | Encrypted notebooks | Hybrid ML-KEM-1024 + X448 | [Released · v1.1.0](https://github.com/effjy/pq-note/releases/tag/v1.1.0) |
 | [**PQOTP**](https://github.com/effjy/pqotp) | TOTP authenticator | Hybrid ML-KEM-1024 + X448 vault | [Released · v0.2.0](https://github.com/effjy/pqotp/releases/tag/v0.2.0) |
+| [**PQ-Zip**](https://github.com/effjy/pq-zip) | Compressed, encrypted archives | Hybrid ML-KEM-1024 + X448 | [Released · v1.1.0](https://github.com/effjy/pq-zip/releases/tag/v1.1.0) |
 
 ---
 
