@@ -54,9 +54,9 @@ Preview TRIM support on ext4 and see how much free space Freepass verified after
   <img src="https://raw.githubusercontent.com/effjy/pqpman/main/data/pqpman-128.png" width="44" alt="PQPMan">
 </a>
 
-[**PQPMan · LINUX PASSWORD MANAGER →**](https://github.com/effjy/pqpman)
+[**PQPMan · POST-QUANTUM PASSWORD MANAGER →**](https://github.com/effjy/pqpman)
 
-Generate passwords and search a local encrypted vault with optional hybrid protection using ML-KEM-1024 and X448.
+Manage passwords locally on Linux. New vaults use hybrid ML-KEM-1024 + X448 protection by default.
 
 ---
 
