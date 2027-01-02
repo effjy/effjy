@@ -20,6 +20,33 @@ independent adversarial scrutiny.
 
 ---
 
+### Krakken Software
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/krakken-cryptanalysis-challenge/releases/tag/krakken-disk-v22.0.1">
+        <img src="icons/krakken-disk.svg" width="44" height="44" alt="Krakken-Disk">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/krakken-cryptanalysis-challenge/releases/tag/krakken-disk-v22.0.1"><strong>KRAKKEN-DISK · ENCRYPTED VOLUMES →</strong></a>
+      <br><br>
+      Create and unlock encrypted volumes using the experimental Krakken-2048 permutation, with three selectable sponge profiles.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/krakken-cryptanalysis-challenge/releases/tag/kzip-v1.1.4">
+        <img src="icons/krakken-zip.svg" width="44" height="44" alt="Krakken Zip (KZIP)">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/krakken-cryptanalysis-challenge/releases/tag/kzip-v1.1.4"><strong>KRAKKEN ZIP (KZIP) · ENCRYPTED ARCHIVES →</strong></a>
+      <br><br>
+      Compress and encrypt archives from the command line using Zstandard, Argon2id and the experimental Krakken-2048 permutation.
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Linux Security Software
 
 <table width="100%">
