@@ -70,6 +70,16 @@ See what changed on your workstation overnight, what needs attention and which c
 
 ---
 
+<a href="https://github.com/effjy/burrow">
+  <img src="https://raw.githubusercontent.com/effjy/burrow/main/.github/burrow-icon.png" width="44" height="44" alt="Burrow">
+</a>
+
+[**BURROW · DNS EXFILTRATION MONITOR →**](https://github.com/effjy/burrow)
+
+Spot unusual DNS patterns, inspect the evidence behind each alert and see which processes made the requests.
+
+---
+
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
