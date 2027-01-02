@@ -61,7 +61,7 @@ Generate passwords and search a local encrypted vault with optional hybrid prote
 ---
 
 <a href="https://github.com/effjy/nightwatch">
-  <img src="https://raw.githubusercontent.com/effjy/nightwatch/main/titles/nightwatch-title.svg" width="176" alt="Nightwatch">
+  <img src="https://raw.githubusercontent.com/effjy/nightwatch/main/.github/nightwatch-icon.png" width="44" height="44" alt="Nightwatch">
 </a>
 
 [**NIGHTWATCH · LINUX HOST MONITOR →**](https://github.com/effjy/nightwatch)
