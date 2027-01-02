@@ -60,6 +60,16 @@ Generate passwords and search a local encrypted vault with optional hybrid prote
 
 ---
 
+<a href="https://github.com/effjy/nightwatch">
+  <img src="https://raw.githubusercontent.com/effjy/nightwatch/main/titles/nightwatch-title.svg" width="176" alt="Nightwatch">
+</a>
+
+[**NIGHTWATCH · LINUX HOST MONITOR →**](https://github.com/effjy/nightwatch)
+
+See what changed on your workstation overnight, what needs attention and which checks couldn't finish.
+
+---
+
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
