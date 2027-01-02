@@ -79,93 +79,102 @@ independent adversarial scrutiny.
 
 ---
 
-<a href="https://github.com/effjy/pqpman">
-  <img src="https://raw.githubusercontent.com/effjy/pqpman/main/data/pqpman-128.png" width="44" alt="PQPMan">
-</a>
+### Post-Quantum Software
 
-[**PQPMan · POST-QUANTUM PASSWORD MANAGER →**](https://github.com/effjy/pqpman)
-
-Manage passwords locally on Linux. New vaults use hybrid ML-KEM-1024 + X448 protection by default.
-
----
-
-<a href="https://github.com/effjy/pq-audit">
-  <img src="https://raw.githubusercontent.com/effjy/pq-audit/main/gui/dev.pqaudit.gui.svg" width="44" height="44" alt="PQ-AUDIT">
-</a>
-
-[**PQ-AUDIT · POST-QUANTUM AUDIT LOGGING →**](https://github.com/effjy/pq-audit)
-
-Sign Linux audit logs with ML-DSA and prove that a single event was recorded without sharing the entire log.
-
----
-
-<a href="https://github.com/effjy/pq-sealed">
-  <img src="https://raw.githubusercontent.com/effjy/pq-sealed/main/data/pq-sealed-128.png" width="44" height="44" alt="PQ-Sealed">
-</a>
-
-[**PQ-Sealed · POST-QUANTUM ENCRYPTED BACKUPS →**](https://github.com/effjy/pq-sealed)
-
-Back up changed files, browse earlier snapshots and verify their signatures before restoring a folder.
-
----
-
-<a href="https://github.com/effjy/pq-shard">
-  <img src="https://raw.githubusercontent.com/effjy/pq-shard/main/data/pqshard-128.png" width="44" height="44" alt="PQ-Shard">
-</a>
-
-[**PQ-Shard · POST-QUANTUM SECRET SHARING →**](https://github.com/effjy/pq-shard)
-
-Split text or a file into shares, choose how many you need for recovery and optionally seal each share with a passphrase.
-
----
-
-<a href="https://github.com/effjy/pq-sign">
-  <img src="https://raw.githubusercontent.com/effjy/pq-sign/main/data/pq-sign.svg" width="44" height="44" alt="PQ-Sign">
-</a>
-
-[**PQ-Sign · POST-QUANTUM FILE SIGNATURES →**](https://github.com/effjy/pq-sign)
-
-Sign files and verify detached signatures from the Linux terminal or GTK desktop app.
-
----
-
-<a href="https://github.com/effjy/pq-scan">
-  <img src="https://raw.githubusercontent.com/effjy/pq-scan/main/.github/pq-scan.png" width="44" height="44" alt="PQ-Scan">
-</a>
-
-[**PQ-Scan · POST-QUANTUM TLS READINESS →**](https://github.com/effjy/pq-scan)
-
-Check which hybrid TLS groups your server supports and which group it selects when offered both hybrid and classical options.
-
----
-
-<a href="https://github.com/effjy/pq-note">
-  <img src="https://raw.githubusercontent.com/effjy/pq-note/main/data/pqnote-128.png" width="44" height="44" alt="PQ-Note">
-</a>
-
-[**PQ-Note · POST-QUANTUM ENCRYPTED NOTES →**](https://github.com/effjy/pq-note)
-
-Write, search and lock notes on Linux. Each notebook has its own master password and lives in a single encrypted file.
-
----
-
-<a href="https://github.com/effjy/pqotp">
-  <img src="https://raw.githubusercontent.com/effjy/pqotp/main/data/pqotp-128.png" width="44" height="44" alt="PQOTP">
-</a>
-
-[**PQOTP · AUTHENTICATOR WITH A POST-QUANTUM VAULT →**](https://github.com/effjy/pqotp)
-
-Generate time-based one-time passwords on Linux and keep your account secrets in a local encrypted vault.
-
----
-
-<a href="https://github.com/effjy/pq-zip">
-  <img src="https://raw.githubusercontent.com/effjy/pq-zip/main/data/pqzip-128.png" width="44" height="44" alt="PQ-Zip">
-</a>
-
-[**PQ-Zip · POST-QUANTUM ENCRYPTED ARCHIVES →**](https://github.com/effjy/pq-zip)
-
-Compress and encrypt files, folder names and directory structure in one password-protected .pqz archive.
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-audit">
+        <img src="https://raw.githubusercontent.com/effjy/pq-audit/main/gui/dev.pqaudit.gui.svg" width="44" height="44" alt="PQ-AUDIT">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-audit"><strong>PQ-AUDIT · POST-QUANTUM AUDIT LOGGING →</strong></a>
+      <br><br>
+      Sign Linux audit logs with ML-DSA and prove that a single event was recorded without sharing the entire log.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-note">
+        <img src="https://raw.githubusercontent.com/effjy/pq-note/main/data/pqnote-128.png" width="44" height="44" alt="PQ-Note">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-note"><strong>PQ-Note · POST-QUANTUM ENCRYPTED NOTES →</strong></a>
+      <br><br>
+      Write, search and lock notes on Linux. Each notebook has its own master password and lives in a single encrypted file.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-scan">
+        <img src="https://raw.githubusercontent.com/effjy/pq-scan/main/.github/pq-scan.png" width="44" height="44" alt="PQ-Scan">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-scan"><strong>PQ-Scan · POST-QUANTUM TLS READINESS →</strong></a>
+      <br><br>
+      Check which hybrid TLS groups your server supports and which group it selects when offered both hybrid and classical options.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-sealed">
+        <img src="https://raw.githubusercontent.com/effjy/pq-sealed/main/data/pq-sealed-128.png" width="44" height="44" alt="PQ-Sealed">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-sealed"><strong>PQ-Sealed · POST-QUANTUM ENCRYPTED BACKUPS →</strong></a>
+      <br><br>
+      Back up changed files, browse earlier snapshots and verify their signatures before restoring a folder.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-shard">
+        <img src="https://raw.githubusercontent.com/effjy/pq-shard/main/data/pqshard-128.png" width="44" height="44" alt="PQ-Shard">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-shard"><strong>PQ-Shard · POST-QUANTUM SECRET SHARING →</strong></a>
+      <br><br>
+      Split text or a file into shares, choose how many you need for recovery and optionally seal each share with a passphrase.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-sign">
+        <img src="https://raw.githubusercontent.com/effjy/pq-sign/main/data/pq-sign.svg" width="44" height="44" alt="PQ-Sign">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-sign"><strong>PQ-Sign · POST-QUANTUM FILE SIGNATURES →</strong></a>
+      <br><br>
+      Sign files and verify detached signatures from the Linux terminal or GTK desktop app.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-zip">
+        <img src="https://raw.githubusercontent.com/effjy/pq-zip/main/data/pqzip-128.png" width="44" height="44" alt="PQ-Zip">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-zip"><strong>PQ-Zip · POST-QUANTUM ENCRYPTED ARCHIVES →</strong></a>
+      <br><br>
+      Compress and encrypt files, folder names and directory structure in one password-protected .pqz archive.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pqotp">
+        <img src="https://raw.githubusercontent.com/effjy/pqotp/main/data/pqotp-128.png" width="44" height="44" alt="PQOTP">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pqotp"><strong>PQOTP · AUTHENTICATOR WITH A POST-QUANTUM VAULT →</strong></a>
+      <br><br>
+      Generate time-based one-time passwords on Linux and keep your account secrets in a local encrypted vault.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pqpman">
+        <img src="https://raw.githubusercontent.com/effjy/pqpman/main/data/pqpman-128.png" width="44" alt="PQPMan">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pqpman"><strong>PQPMan · POST-QUANTUM PASSWORD MANAGER →</strong></a>
+      <br><br>
+      Manage passwords locally on Linux. New vaults use hybrid ML-KEM-1024 + X448 protection by default.
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 ---
 
