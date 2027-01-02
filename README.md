@@ -121,6 +121,17 @@ independent adversarial scrutiny.
       Send a file directly between two Linux computers over an encrypted connection with ML-KEM-1024 + X448.
     </td>
     <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-tunnel">
+        <img src="https://raw.githubusercontent.com/effjy/pq-tunnel/main/icons/pq-tunnel.png" width="44" height="44" alt="PQ-Tunnel">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-tunnel"><strong>PQ-Tunnel · POST-QUANTUM VPN →</strong></a>
+      <br><br>
+      Connect two Linux hosts over an encrypted point-to-point VPN with ML-KEM-1024 + X448 and automatic rekeying.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-zip">
         <img src="https://raw.githubusercontent.com/effjy/pq-zip/main/data/pqzip-128.png" width="44" height="44" alt="PQ-Zip">
       </a>
@@ -129,8 +140,6 @@ independent adversarial scrutiny.
       <br><br>
       Compress and encrypt files, folder names and directory structure in one password-protected .pqz archive.
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pqotp">
         <img src="https://raw.githubusercontent.com/effjy/pqotp/main/data/pqotp-128.png" width="44" height="44" alt="PQOTP">
@@ -140,6 +149,8 @@ independent adversarial scrutiny.
       <br><br>
       Generate time-based one-time passwords on Linux and keep your account secrets in a local encrypted vault.
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pqpman">
         <img src="https://raw.githubusercontent.com/effjy/pqpman/main/data/pqpman-128.png" width="44" alt="PQPMan">
@@ -149,6 +160,7 @@ independent adversarial scrutiny.
       <br><br>
       Manage passwords locally on Linux. New vaults use hybrid ML-KEM-1024 + X448 protection by default.
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
