@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Krakken-Disk</title>
+  <rect x="4" y="4" width="120" height="120" rx="27" fill="#101827" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="21" y="22" width="86" height="84" rx="13" fill="#1e293b" stroke="#67e8f9" stroke-width="3"/>
+  <circle cx="56" cy="55" r="23" fill="#101827" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="56" cy="55" r="6" fill="#22d3ee"/>
+  <path d="M83 34 65 61 49 72" fill="none" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="83" cy="34" r="4" fill="#67e8f9"/>
+  <path d="M31 92h20" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+  <rect x="72" y="76" width="39" height="33" rx="7" fill="#0891b2" stroke="#101827" stroke-width="3"/>
+  <path d="M81 76v-7a10 10 0 0 1 20 0v7" fill="none" stroke="#67e8f9" stroke-width="5"/>
+  <circle cx="91.5" cy="89" r="3.5" fill="#ecfeff"/>
+  <path d="M91.5 91v7" stroke="#ecfeff" stroke-width="3" stroke-linecap="round"/>
+</svg>
