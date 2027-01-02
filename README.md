@@ -80,12 +80,22 @@ Spot unusual DNS patterns, inspect the evidence behind each alert and see which 
 
 ---
 
+<a href="https://github.com/effjy/pq-audit">
+  <img src="https://raw.githubusercontent.com/effjy/pq-audit/main/gui/dev.pqaudit.gui.svg" width="44" height="44" alt="PQ-AUDIT">
+</a>
+
+[**PQ-AUDIT · POST-QUANTUM AUDIT LOGGING →**](https://github.com/effjy/pq-audit)
+
+Sign Linux audit logs with ML-DSA and prove that a single event was recorded without sharing the entire log.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
 | --- | --- | --- | --- |
 | [**PQPMan**](https://github.com/effjy/pqpman) | Local password vaults | Hybrid ML-KEM-1024 + X448 | [Released · v1.2.1](https://github.com/effjy/pqpman/releases/tag/v1.2.1) |
-| **PQ-AUDIT** | Tamper-evident audit logs | ML-DSA-65 signatures | **Coming Soon** |
+| [**PQ-AUDIT**](https://github.com/effjy/pq-audit) | Tamper-evident audit logs | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-audit/releases/tag/v1.0.0) |
 
 ---
 
