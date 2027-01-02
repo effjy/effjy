@@ -178,22 +178,6 @@ independent adversarial scrutiny.
 
 ---
 
-### Post-Quantum Software — Technical Details
-
-| Project | Purpose | Default protection | Status |
-| --- | --- | --- | --- |
-| [**PQPMan**](https://github.com/effjy/pqpman) | Local password vaults | Hybrid ML-KEM-1024 + X448 | [Released · v1.2.1](https://github.com/effjy/pqpman/releases/tag/v1.2.1) |
-| [**PQ-AUDIT**](https://github.com/effjy/pq-audit) | Tamper-evident audit logs | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-audit/releases/tag/v1.0.0) |
-| [**PQ-Sealed**](https://github.com/effjy/pq-sealed) | Incremental encrypted backups | Hybrid ML-KEM-1024 + X448 and ML-DSA-65 signatures | [Released · v1.1.0](https://github.com/effjy/pq-sealed/releases/tag/v1.1.0) |
-| [**PQ-Shard**](https://github.com/effjy/pq-shard) | Threshold secret sharing | Shamir with optional ML-KEM-1024 + X448 sealing | [Released · v1.1.0](https://github.com/effjy/pq-shard/releases/tag/v1.1.0) |
-| [**PQ-Sign**](https://github.com/effjy/pq-sign) | Detached file signatures | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-sign/releases/tag/v1.0.0) |
-| [**PQ-Scan**](https://github.com/effjy/pq-scan) | TLS readiness checks | Reports hybrid ML-KEM support | [Released · v1.1.1](https://github.com/effjy/pq-scan/releases/tag/v1.1.1) |
-| [**PQ-Note**](https://github.com/effjy/pq-note) | Encrypted notebooks | Hybrid ML-KEM-1024 + X448 | [Released · v1.1.0](https://github.com/effjy/pq-note/releases/tag/v1.1.0) |
-| [**PQOTP**](https://github.com/effjy/pqotp) | TOTP authenticator | Hybrid ML-KEM-1024 + X448 vault | [Released · v0.2.0](https://github.com/effjy/pqotp/releases/tag/v0.2.0) |
-| [**PQ-Zip**](https://github.com/effjy/pq-zip) | Compressed, encrypted archives | Hybrid ML-KEM-1024 + X448 | [Released · v1.1.0](https://github.com/effjy/pq-zip/releases/tag/v1.1.0) |
-
----
-
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
