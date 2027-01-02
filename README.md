@@ -120,6 +120,16 @@ Sign files and verify detached signatures from the Linux terminal or GTK desktop
 
 ---
 
+<a href="https://github.com/effjy/pq-scan">
+  <img src="https://raw.githubusercontent.com/effjy/pq-scan/main/.github/pq-scan.png" width="44" height="44" alt="PQ-Scan">
+</a>
+
+[**PQ-Scan · POST-QUANTUM TLS READINESS →**](https://github.com/effjy/pq-scan)
+
+Check which hybrid TLS groups your server supports and which group it selects when offered both hybrid and classical options.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
@@ -129,6 +139,7 @@ Sign files and verify detached signatures from the Linux terminal or GTK desktop
 | [**PQ-Sealed**](https://github.com/effjy/pq-sealed) | Incremental encrypted backups | Hybrid ML-KEM-1024 + X448 and ML-DSA-65 signatures | [Released · v1.1.0](https://github.com/effjy/pq-sealed/releases/tag/v1.1.0) |
 | [**PQ-Shard**](https://github.com/effjy/pq-shard) | Threshold secret sharing | Shamir with optional ML-KEM-1024 + X448 sealing | [Released · v1.1.0](https://github.com/effjy/pq-shard/releases/tag/v1.1.0) |
 | [**PQ-Sign**](https://github.com/effjy/pq-sign) | Detached file signatures | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-sign/releases/tag/v1.0.0) |
+| [**PQ-Scan**](https://github.com/effjy/pq-scan) | TLS readiness checks | Reports hybrid ML-KEM support | [Released · v1.1.1](https://github.com/effjy/pq-scan/releases/tag/v1.1.1) |
 
 ---
 
