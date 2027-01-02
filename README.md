@@ -61,6 +61,17 @@ independent adversarial scrutiny.
       Sign Linux audit logs with ML-DSA and prove that a single event was recorded without sharing the entire log.
     </td>
     <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/pq-chat">
+        <img src="https://raw.githubusercontent.com/effjy/pq-chat/main/data/pqchat-128.png" width="44" alt="PQ-Chat">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/pq-chat"><strong>PQ-Chat · POST-QUANTUM MESSENGER →</strong></a>
+      <br><br>
+      Chat directly between two Linux desktops with a hybrid ML-KEM-1024 + X448 handshake and a fresh key for every message.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-note">
         <img src="https://raw.githubusercontent.com/effjy/pq-note/main/data/pqnote-128.png" width="44" height="44" alt="PQ-Note">
       </a>
@@ -69,8 +80,6 @@ independent adversarial scrutiny.
       <br><br>
       Write, search and lock notes on Linux. Each notebook has its own master password and lives in a single encrypted file.
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-scan">
         <img src="https://raw.githubusercontent.com/effjy/pq-scan/main/.github/pq-scan.png" width="44" height="44" alt="PQ-Scan">
@@ -80,6 +89,8 @@ independent adversarial scrutiny.
       <br><br>
       Check which hybrid TLS groups your server supports and which group it selects when offered both hybrid and classical options.
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-sealed">
         <img src="https://raw.githubusercontent.com/effjy/pq-sealed/main/data/pq-sealed-128.png" width="44" height="44" alt="PQ-Sealed">
@@ -89,8 +100,6 @@ independent adversarial scrutiny.
       <br><br>
       Back up changed files, browse earlier snapshots and verify their signatures before restoring a folder.
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-shard">
         <img src="https://raw.githubusercontent.com/effjy/pq-shard/main/data/pqshard-128.png" width="44" height="44" alt="PQ-Shard">
@@ -100,6 +109,8 @@ independent adversarial scrutiny.
       <br><br>
       Split text or a file into shares, choose how many you need for recovery and optionally seal each share with a passphrase.
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-sign">
         <img src="https://raw.githubusercontent.com/effjy/pq-sign/main/data/pq-sign.svg" width="44" height="44" alt="PQ-Sign">
@@ -109,8 +120,6 @@ independent adversarial scrutiny.
       <br><br>
       Sign files and verify detached signatures from the Linux terminal or GTK desktop app.
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-transfer">
         <img src="https://raw.githubusercontent.com/effjy/pq-transfer/main/data/pqtransfer-128.png" width="44" height="44" alt="PQ-Transfer">
@@ -120,6 +129,8 @@ independent adversarial scrutiny.
       <br><br>
       Send a file directly between two Linux computers over an encrypted connection with ML-KEM-1024 + X448.
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-tunnel">
         <img src="https://raw.githubusercontent.com/effjy/pq-tunnel/main/icons/pq-tunnel.png" width="44" height="44" alt="PQ-Tunnel">
@@ -129,8 +140,6 @@ independent adversarial scrutiny.
       <br><br>
       Connect two Linux hosts over an encrypted point-to-point VPN with ML-KEM-1024 + X448 and automatic rekeying.
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pq-zip">
         <img src="https://raw.githubusercontent.com/effjy/pq-zip/main/data/pqzip-128.png" width="44" height="44" alt="PQ-Zip">
@@ -140,6 +149,8 @@ independent adversarial scrutiny.
       <br><br>
       Compress and encrypt files, folder names and directory structure in one password-protected .pqz archive.
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pqotp">
         <img src="https://raw.githubusercontent.com/effjy/pqotp/main/data/pqotp-128.png" width="44" height="44" alt="PQOTP">
@@ -149,8 +160,6 @@ independent adversarial scrutiny.
       <br><br>
       Generate time-based one-time passwords on Linux and keep your account secrets in a local encrypted vault.
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pqpman">
         <img src="https://raw.githubusercontent.com/effjy/pqpman/main/data/pqpman-128.png" width="44" alt="PQPMan">
@@ -160,7 +169,6 @@ independent adversarial scrutiny.
       <br><br>
       Manage passwords locally on Linux. New vaults use hybrid ML-KEM-1024 + X448 protection by default.
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
