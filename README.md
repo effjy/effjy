@@ -100,6 +100,16 @@ Back up changed files, browse earlier snapshots and verify their signatures befo
 
 ---
 
+<a href="https://github.com/effjy/pq-shard">
+  <img src="https://raw.githubusercontent.com/effjy/pq-shard/main/data/pqshard-128.png" width="44" height="44" alt="PQ-Shard">
+</a>
+
+[**PQ-Shard · POST-QUANTUM SECRET SHARING →**](https://github.com/effjy/pq-shard)
+
+Split text or a file into shares, choose how many you need for recovery and optionally seal each share with a passphrase.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
@@ -107,6 +117,7 @@ Back up changed files, browse earlier snapshots and verify their signatures befo
 | [**PQPMan**](https://github.com/effjy/pqpman) | Local password vaults | Hybrid ML-KEM-1024 + X448 | [Released · v1.2.1](https://github.com/effjy/pqpman/releases/tag/v1.2.1) |
 | [**PQ-AUDIT**](https://github.com/effjy/pq-audit) | Tamper-evident audit logs | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-audit/releases/tag/v1.0.0) |
 | [**PQ-Sealed**](https://github.com/effjy/pq-sealed) | Incremental encrypted backups | Hybrid ML-KEM-1024 + X448 and ML-DSA-65 signatures | [Released · v1.1.0](https://github.com/effjy/pq-sealed/releases/tag/v1.1.0) |
+| [**PQ-Shard**](https://github.com/effjy/pq-shard) | Threshold secret sharing | Shamir with optional ML-KEM-1024 + X448 sealing | [Released · v1.1.0](https://github.com/effjy/pq-shard/releases/tag/v1.1.0) |
 
 ---
 
