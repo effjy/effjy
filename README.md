@@ -178,7 +178,7 @@ independent adversarial scrutiny.
 
 ---
 
-### Post-Quantum Software Collection
+### Post-Quantum Software — Technical Details
 
 | Project | Purpose | Default protection | Status |
 | --- | --- | --- | --- |
