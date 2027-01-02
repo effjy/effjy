@@ -20,33 +20,62 @@ independent adversarial scrutiny.
 
 ---
 
-<a href="https://github.com/effjy/sentinel">
-  <img src="https://raw.githubusercontent.com/effjy/sentinel/main/icons/sentinel.svg" width="44" alt="Sentinel">
-</a>
+### Linux Security Software
 
-[**SENTINEL · LINUX FIREWALL →**](https://github.com/effjy/sentinel)
-
-Decide which apps can connect, save rules by destination, and see why a connection was allowed or blocked.
-
----
-
-<a href="https://github.com/effjy/rescue">
-  <img src="https://raw.githubusercontent.com/effjy/rescue/main/.github/rescue.svg" width="44" alt="RESCUE">
-</a>
-
-[**RESCUE · LINUX INTEGRITY MONITOR →**](https://github.com/effjy/rescue)
-
-Watch for changes to processes, sockets and critical files, compare them with a signed baseline, and save a report from the terminal.
-
----
-
-<a href="https://github.com/effjy/freepass">
-  <img src="https://raw.githubusercontent.com/effjy/freepass/main/.github/freepass.svg" width="44" alt="Freepass">
-</a>
-
-[**FREEPASS · LINUX FREE-SPACE WIPING →**](https://github.com/effjy/freepass)
-
-Preview TRIM support on ext4 and see how much free space Freepass verified after an overwrite.
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/burrow">
+        <img src="https://raw.githubusercontent.com/effjy/burrow/main/.github/burrow-icon.png" width="44" height="44" alt="Burrow">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/burrow"><strong>BURROW · DNS EXFILTRATION MONITOR →</strong></a>
+      <br><br>
+      Spot unusual DNS patterns, inspect the evidence behind each alert and see which processes made the requests.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/freepass">
+        <img src="https://raw.githubusercontent.com/effjy/freepass/main/.github/freepass.svg" width="44" alt="Freepass">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/freepass"><strong>FREEPASS · LINUX FREE-SPACE WIPING →</strong></a>
+      <br><br>
+      Preview TRIM support on ext4 and see how much free space Freepass verified after an overwrite.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/nightwatch">
+        <img src="https://raw.githubusercontent.com/effjy/nightwatch/main/.github/nightwatch-icon.png" width="44" height="44" alt="Nightwatch">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/nightwatch"><strong>NIGHTWATCH · LINUX HOST MONITOR →</strong></a>
+      <br><br>
+      See what changed on your workstation overnight, what needs attention and which checks couldn't finish.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/rescue">
+        <img src="https://raw.githubusercontent.com/effjy/rescue/main/.github/rescue.svg" width="44" alt="RESCUE">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/rescue"><strong>RESCUE · LINUX INTEGRITY MONITOR →</strong></a>
+      <br><br>
+      Watch for changes to processes, sockets and critical files, compare them with a signed baseline, and save a report from the terminal.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/sentinel">
+        <img src="https://raw.githubusercontent.com/effjy/sentinel/main/icons/sentinel.svg" width="44" alt="Sentinel">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/sentinel"><strong>SENTINEL · LINUX FIREWALL →</strong></a>
+      <br><br>
+      Decide which apps can connect, save rules by destination, and see why a connection was allowed or blocked.
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 ---
 
@@ -57,26 +86,6 @@ Preview TRIM support on ext4 and see how much free space Freepass verified after
 [**PQPMan · POST-QUANTUM PASSWORD MANAGER →**](https://github.com/effjy/pqpman)
 
 Manage passwords locally on Linux. New vaults use hybrid ML-KEM-1024 + X448 protection by default.
-
----
-
-<a href="https://github.com/effjy/nightwatch">
-  <img src="https://raw.githubusercontent.com/effjy/nightwatch/main/.github/nightwatch-icon.png" width="44" height="44" alt="Nightwatch">
-</a>
-
-[**NIGHTWATCH · LINUX HOST MONITOR →**](https://github.com/effjy/nightwatch)
-
-See what changed on your workstation overnight, what needs attention and which checks couldn't finish.
-
----
-
-<a href="https://github.com/effjy/burrow">
-  <img src="https://raw.githubusercontent.com/effjy/burrow/main/.github/burrow-icon.png" width="44" height="44" alt="Burrow">
-</a>
-
-[**BURROW · DNS EXFILTRATION MONITOR →**](https://github.com/effjy/burrow)
-
-Spot unusual DNS patterns, inspect the evidence behind each alert and see which processes made the requests.
 
 ---
 
