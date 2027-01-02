@@ -140,6 +140,16 @@ Write, search and lock notes on Linux. Each notebook has its own master password
 
 ---
 
+<a href="https://github.com/effjy/pqotp">
+  <img src="https://raw.githubusercontent.com/effjy/pqotp/main/data/pqotp-128.png" width="44" height="44" alt="PQOTP">
+</a>
+
+[**PQOTP · AUTHENTICATOR WITH A POST-QUANTUM VAULT →**](https://github.com/effjy/pqotp)
+
+Generate time-based one-time passwords on Linux and keep your account secrets in a local encrypted vault.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
@@ -151,6 +161,7 @@ Write, search and lock notes on Linux. Each notebook has its own master password
 | [**PQ-Sign**](https://github.com/effjy/pq-sign) | Detached file signatures | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-sign/releases/tag/v1.0.0) |
 | [**PQ-Scan**](https://github.com/effjy/pq-scan) | TLS readiness checks | Reports hybrid ML-KEM support | [Released · v1.1.1](https://github.com/effjy/pq-scan/releases/tag/v1.1.1) |
 | [**PQ-Note**](https://github.com/effjy/pq-note) | Encrypted notebooks | Hybrid ML-KEM-1024 + X448 | [Released · v1.1.0](https://github.com/effjy/pq-note/releases/tag/v1.1.0) |
+| [**PQOTP**](https://github.com/effjy/pqotp) | TOTP authenticator | Hybrid ML-KEM-1024 + X448 vault | [Released · v0.2.0](https://github.com/effjy/pqotp/releases/tag/v0.2.0) |
 
 ---
 
