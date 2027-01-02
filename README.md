@@ -110,6 +110,16 @@ Split text or a file into shares, choose how many you need for recovery and opti
 
 ---
 
+<a href="https://github.com/effjy/pq-sign">
+  <img src="https://raw.githubusercontent.com/effjy/pq-sign/main/data/pq-sign.svg" width="44" height="44" alt="PQ-Sign">
+</a>
+
+[**PQ-Sign · POST-QUANTUM FILE SIGNATURES →**](https://github.com/effjy/pq-sign)
+
+Sign files and verify detached signatures from the Linux terminal or GTK desktop app.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
@@ -118,6 +128,7 @@ Split text or a file into shares, choose how many you need for recovery and opti
 | [**PQ-AUDIT**](https://github.com/effjy/pq-audit) | Tamper-evident audit logs | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-audit/releases/tag/v1.0.0) |
 | [**PQ-Sealed**](https://github.com/effjy/pq-sealed) | Incremental encrypted backups | Hybrid ML-KEM-1024 + X448 and ML-DSA-65 signatures | [Released · v1.1.0](https://github.com/effjy/pq-sealed/releases/tag/v1.1.0) |
 | [**PQ-Shard**](https://github.com/effjy/pq-shard) | Threshold secret sharing | Shamir with optional ML-KEM-1024 + X448 sealing | [Released · v1.1.0](https://github.com/effjy/pq-shard/releases/tag/v1.1.0) |
+| [**PQ-Sign**](https://github.com/effjy/pq-sign) | Detached file signatures | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-sign/releases/tag/v1.0.0) |
 
 ---
 
