@@ -171,7 +171,7 @@ independent adversarial scrutiny.
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/pqpman">
         <img src="https://raw.githubusercontent.com/effjy/pqpman/main/data/pqpman-128.png" width="44" alt="PQPMan">
       </a>
@@ -179,6 +179,15 @@ independent adversarial scrutiny.
       <a href="https://github.com/effjy/pqpman"><strong>PQPMan · POST-QUANTUM PASSWORD MANAGER →</strong></a>
       <br><br>
       Manage passwords locally on Linux. New vaults use hybrid ML-KEM-1024 + X448 protection by default.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/vigil">
+        <img src="https://raw.githubusercontent.com/effjy/vigil/main/icons/vigil.svg" width="44" height="44" alt="Vigil">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/vigil"><strong>Vigil · POST-QUANTUM FILE INTEGRITY →</strong></a>
+      <br><br>
+      Detect changes to Linux files and metadata against ML-DSA-signed baselines, with live monitoring and a GTK4 desktop interface.
     </td>
   </tr>
 </table>
