@@ -50,6 +50,16 @@ Preview TRIM support on ext4 and see how much free space Freepass verified after
 
 ---
 
+<a href="https://github.com/effjy/pqpman">
+  <img src="https://raw.githubusercontent.com/effjy/pqpman/main/data/pqpman-128.png" width="44" alt="PQPMan">
+</a>
+
+[**PQPMan · LINUX PASSWORD MANAGER →**](https://github.com/effjy/pqpman)
+
+Generate passwords and search a local encrypted vault with optional hybrid protection using ML-KEM-1024 and X448.
+
+---
+
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
