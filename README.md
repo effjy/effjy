@@ -90,12 +90,23 @@ Sign Linux audit logs with ML-DSA and prove that a single event was recorded wit
 
 ---
 
+<a href="https://github.com/effjy/pq-sealed">
+  <img src="https://raw.githubusercontent.com/effjy/pq-sealed/main/data/pq-sealed-128.png" width="44" height="44" alt="PQ-Sealed">
+</a>
+
+[**PQ-Sealed · POST-QUANTUM ENCRYPTED BACKUPS →**](https://github.com/effjy/pq-sealed)
+
+Back up changed files, browse earlier snapshots and verify their signatures before restoring a folder.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
 | --- | --- | --- | --- |
 | [**PQPMan**](https://github.com/effjy/pqpman) | Local password vaults | Hybrid ML-KEM-1024 + X448 | [Released · v1.2.1](https://github.com/effjy/pqpman/releases/tag/v1.2.1) |
 | [**PQ-AUDIT**](https://github.com/effjy/pq-audit) | Tamper-evident audit logs | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-audit/releases/tag/v1.0.0) |
+| [**PQ-Sealed**](https://github.com/effjy/pq-sealed) | Incremental encrypted backups | Hybrid ML-KEM-1024 + X448 and ML-DSA-65 signatures | [Released · v1.1.0](https://github.com/effjy/pq-sealed/releases/tag/v1.1.0) |
 
 ---
 
