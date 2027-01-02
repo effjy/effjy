@@ -244,6 +244,14 @@ independent adversarial scrutiny.
 
 ---
 
+### Research Publications
+
+[**Exact Extremal Thresholds, Rigidity, and Second-Largest Counts of Minimal Hypergraph Transversals**](https://doi.org/10.6084/m9.figshare.35539117)
+
+<sub>Preprint · Figshare · 2027 · DOI: 10.6084/m9.figshare.35539117</sub>
+
+---
+
 **Jean-François Lachance-Caumartin**
 
 Security Analyst · Cryptographic Researcher
