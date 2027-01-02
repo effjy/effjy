@@ -130,6 +130,16 @@ Check which hybrid TLS groups your server supports and which group it selects wh
 
 ---
 
+<a href="https://github.com/effjy/pq-note">
+  <img src="https://raw.githubusercontent.com/effjy/pq-note/main/data/pqnote-128.png" width="44" height="44" alt="PQ-Note">
+</a>
+
+[**PQ-Note · POST-QUANTUM ENCRYPTED NOTES →**](https://github.com/effjy/pq-note)
+
+Write, search and lock notes on Linux. Each notebook has its own master password and lives in a single encrypted file.
+
+---
+
 ### Post-Quantum Software Collection
 
 | Project | Purpose | Default protection | Status |
@@ -140,6 +150,7 @@ Check which hybrid TLS groups your server supports and which group it selects wh
 | [**PQ-Shard**](https://github.com/effjy/pq-shard) | Threshold secret sharing | Shamir with optional ML-KEM-1024 + X448 sealing | [Released · v1.1.0](https://github.com/effjy/pq-shard/releases/tag/v1.1.0) |
 | [**PQ-Sign**](https://github.com/effjy/pq-sign) | Detached file signatures | ML-DSA-65 signatures | [Released · v1.0.0](https://github.com/effjy/pq-sign/releases/tag/v1.0.0) |
 | [**PQ-Scan**](https://github.com/effjy/pq-scan) | TLS readiness checks | Reports hybrid ML-KEM support | [Released · v1.1.1](https://github.com/effjy/pq-scan/releases/tag/v1.1.1) |
+| [**PQ-Note**](https://github.com/effjy/pq-note) | Encrypted notebooks | Hybrid ML-KEM-1024 + X448 | [Released · v1.1.0](https://github.com/effjy/pq-note/releases/tag/v1.1.0) |
 
 ---
 
