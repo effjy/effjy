@@ -80,6 +80,15 @@ Spot unusual DNS patterns, inspect the evidence behind each alert and see which 
 
 ---
 
+### Post-Quantum Software Collection
+
+| Project | Purpose | Default protection | Status |
+| --- | --- | --- | --- |
+| [**PQPMan**](https://github.com/effjy/pqpman) | Local password vaults | Hybrid ML-KEM-1024 + X448 | [Released · v1.2.1](https://github.com/effjy/pqpman/releases/tag/v1.2.1) |
+| **PQ-AUDIT** | Tamper-evident audit logs | ML-DSA-65 signatures | **Coming Soon** |
+
+---
+
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
