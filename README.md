@@ -239,6 +239,15 @@ independent adversarial scrutiny.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
+      <a href="https://github.com/effjy/securecheck">
+        <img src="https://raw.githubusercontent.com/effjy/securecheck/main/.github/securecheck.svg" width="44" height="44" alt="SecureCheck">
+      </a>
+      <br><br>
+      <a href="https://github.com/effjy/securecheck"><strong>SECURECHECK · LINUX SECURITY AUDITOR →</strong></a>
+      <br><br>
+      Audit Linux hardening settings, review evidence and recommendations in a local HTML report, and compare audit findings over time.
+    </td>
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/effjy/sentinel">
         <img src="https://raw.githubusercontent.com/effjy/sentinel/main/icons/sentinel.svg" width="44" alt="Sentinel">
       </a>
@@ -247,7 +256,6 @@ independent adversarial scrutiny.
       <br><br>
       Decide which apps can connect, save rules by destination, and see why a connection was allowed or blocked.
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
