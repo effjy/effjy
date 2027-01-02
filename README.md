@@ -40,6 +40,16 @@ Watch for changes to processes, sockets and critical files, compare them with a 
 
 ---
 
+<a href="https://github.com/effjy/freepass">
+  <img src="https://raw.githubusercontent.com/effjy/freepass/main/.github/freepass.svg" width="44" alt="Freepass">
+</a>
+
+[**FREEPASS · LINUX FREE-SPACE WIPING →**](https://github.com/effjy/freepass)
+
+Preview TRIM support on ext4 and see how much free space Freepass verified after an overwrite.
+
+---
+
 ### Research Publication
 
 **Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence (Third Revised Edition)**
